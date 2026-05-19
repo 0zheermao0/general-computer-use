@@ -1,0 +1,11 @@
+{
+  "include": ["backend/app", "tests"],
+  "extraPaths": ["backend"],
+  "pythonPath": "/opt/homebrew/Caskroom/miniconda/base/envs/default/bin/python",
+  "executionEnvironments": [
+    {
+      "root": ".",
+      "extraPaths": ["backend"]
+    }
+  ]
+}
